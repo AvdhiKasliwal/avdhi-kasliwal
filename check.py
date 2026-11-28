@@ -37,6 +37,7 @@ flags = []
 
 
 def add(sid, channel, start, end, issue, action, note):
+    note = note.replace(". Log ", "; log ")
     flags.append(dict(station_id=sid, channel=channel,
                       start_utc=pd.Timestamp(start).strftime("%Y-%m-%d %H:%M"),
                       end_utc=pd.Timestamp(end).strftime("%Y-%m-%d %H:%M"),
