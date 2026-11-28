@@ -1,0 +1,29 @@
+station_id,channel,start_utc,end_utc,issue,action,note
+S01,wind_kmh,2025-03-14 00:00,2025-03-14 23:50,strong wind,keep,Peak 60 km/h while at least half the network was also windy.
+S01,rain_mm,2025-03-29 00:00,2025-03-29 23:50,heavy rain,keep,"19.8 mm; network median over the same days 16.1 mm, so it is a real storm."
+S02,pressure_hpa,2025-03-21 17:20,2025-04-11 23:50,step offset in pressure,correct,"Offset against the other stations steps by +6.7 hPa and stays; subtract 6.7 hPa from this point. Log 21 Mar: 'Pressure reading looked ""a bit off"" to the science teacher. Swapped the pressure board with the spare from the cupboard (around 11 am). Didnt calibrate, didnt have the kit.'"
+S02,rain_mm,2025-03-29 00:00,2025-03-29 23:50,heavy rain,keep,"21.2 mm; network median over the same days 16.1 mm, so it is a real storm."
+S03,temp_c,2025-03-05 14:20,2025-03-05 14:20,impossible temperature spike,exclude,"Reads -40.0 C between ordinary neighbouring values (fault code, not weather)."
+S03,temp_c,2025-03-12 03:40,2025-03-12 03:40,impossible temperature spike,exclude,"Reads 85.0 C between ordinary neighbouring values (fault code, not weather)."
+S03,wind_kmh,2025-03-17 00:00,2025-03-17 23:50,strong wind,keep,Peak 54 km/h while at least half the network was also windy.
+S03,temp_c,2025-03-18 06:00,2025-03-21 14:00,sensor stuck,exclude,Exactly 6.5 for 80 h while time of day and neighbours changed.
+S03,rain_mm,2025-03-29 00:00,2025-03-29 23:50,heavy rain,keep,"18.6 mm; network median over the same days 16.1 mm, so it is a real storm."
+S03,temp_c,2025-04-02 22:10,2025-04-02 22:10,impossible temperature spike,exclude,"Reads -40.0 C between ordinary neighbouring values (fault code, not weather)."
+S03,temp_c,2025-04-08 09:50,2025-04-08 09:50,impossible temperature spike,exclude,"Reads 85.0 C between ordinary neighbouring values (fault code, not weather)."
+S04,rain_mm,2025-03-29 03:10,2025-04-02 16:00,rain gauge not registering,exclude,Recorded about zero while the median of the other stations had 32 mm. Log 02 Apr: 'Rain gauge funnel was full of leaves and a bit of a bird nest. Cleaned it out around 10.'
+S04,rain_mm,2025-04-02 16:10,2025-04-02 16:30,false rain burst,exclude,33.4 mm in 3 intervals while the other stations were dry. Log 02 Apr: 'Rain gauge funnel was full of leaves and a bit of a bird nest. Cleaned it out around 10.'
+S04,temp_c,2025-04-07 00:00,2025-04-11 23:50,reads hot in sunshine,exclude,"Sunny-hour excess over other stations averages 3.1 C above this station's normal (peak day 4.6 C) while nights are not warmer. Log 15 Mar: 'Garden committee repainted the fence and the post the shield is on. Looks great, nice and white.'"
+S05,metadata,2025-03-01 00:00,2025-04-11 23:50,station coordinates wrong,correct,"Median of 982 GPS fixes is 39.7540,-104.8957, 20.5 km from stations.csv (39.57,-104.8957); use the GPS position."
+S05,temp_c,2025-03-03 03:10,2025-03-03 05:20,local temperature departure,keep,"Up to 8.2 C from comparable stations, but it builds and fades smoothly (largest 10-min step 0.7 C): local weather such as pooled cold air."
+S05,rh_pct,2025-03-07 12:10,2025-03-11 00:00,humidity above 100%,exclude,"Reaches 105%, which a working sensor cannot report. Log 10 Mar: 'Kids asked why the humidity says 100 all week when it's sunny. Told them I'd ask someone.'"
+S06,temp_c,2025-03-06 18:20,2025-03-06 21:30,local temperature departure,keep,"Up to 8.7 C from comparable stations, but it builds and fades smoothly (largest 10-min step 0.9 C): local weather such as pooled cold air."
+S06,wind_kmh,2025-03-17 00:00,2025-03-17 23:50,strong wind,keep,Peak 54 km/h while at least half the network was also windy.
+S06,wind_kmh,2025-03-19 00:00,2025-03-19 23:50,strong wind,keep,Peak 61 km/h while at least half the network was also windy.
+S06,all,2025-03-24 10:10,2025-04-11 17:50,logger clock wrong,correct,"GPS time differs from logger by +6.00 h on 435 fixes; add +6.00 h to rows in this file-order block (start/end are logger stamps). Log 24 Mar: 'Battery was flat after the cloudy week. Swapped battery, logger rebooted and the clock showed the right time on the screen so I left it.'"
+S07,temp_c,2025-03-17 09:00,2025-03-17 14:00,local temperature departure,keep,"Up to 9.0 C from comparable stations, but it builds and fades smoothly (largest 10-min step 0.8 C): local weather such as pooled cold air."
+S07,temp_c,2025-03-18 08:00,2025-03-18 10:50,local temperature departure,keep,"Up to 6.6 C from comparable stations, but it builds and fades smoothly (largest 10-min step 0.5 C): local weather such as pooled cold air."
+S07,wind_kmh,2025-03-26 15:40,2025-04-11 23:50,wind speed scale changed,correct,"Ratio to the other stations changed by a factor of 3.67 (close to 3.6, m/s logged as km/h); multiply by 3.60. Log 26 Mar: 'Old anemometer cups cracked. Fitted the new anemometer from the spares box (different brand, plugs into the same port). Spinning fine.'"
+S07,rain_mm,2025-03-29 00:00,2025-03-29 23:50,heavy rain,keep,"18.4 mm; network median over the same days 16.1 mm, so it is a real storm."
+S08,wind_kmh,2025-03-14 00:00,2025-03-14 23:50,strong wind,keep,Peak 54 km/h while at least half the network was also windy.
+S08,all,2025-03-16 14:00,2025-03-18 01:30,no data received,exclude,"214 intervals missing; treat as gaps, do not infill totals. Log 17 Mar: 'Data stopped showing up on the website since yesterday morning. Topped up the SIM data plan, came back in the evening.'"
+S08,all,2025-04-05 00:00,2025-04-05 23:50,records uploaded twice,exclude,"144 rows are exact copies of earlier rows; drop the second copy only. Log 05 Apr: 'Website showed the same day twice? Ignored, probably the website.'"
