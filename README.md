@@ -1,6 +1,6 @@
-Name: Harsh <ADD SURNAME>
-Email: <ADD EMAIL>
-Video: <ADD LINK>
+Name: Avdhi Kasliwal
+Email: avdhikasliwal@gmail.com
+Video: https://drive.google.com/file/d/1ZKSCyGr77CwSqC7duVkQXA3esTQkHCAg/view?usp=sharing
 Run: python check.py <pack_folder>
 
 Setup once: `pip install -r requirements.txt` (Python 3.9+). `flags.csv` is written to the folder you run from.
